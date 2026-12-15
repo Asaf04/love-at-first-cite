@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="4 4 40 40">
+  <!-- Love at First Cite: two quotation marks (ink + rubric red) leaning into a heart, on a paper tile. -->
+  <style>
+    .t{fill:#f6f3ec}.l{fill:#1f5964}.r{fill:#a3343f}
+    @media (prefers-color-scheme:dark){.t{fill:#1c2125}.l{fill:#7fc4ce}.r{fill:#ec8c95}}
+  </style>
+  <rect class="t" x="4" y="4" width="40" height="40" rx="9"/>
+  <path class="l" d="M15 7.5A8.5 8.5 0 0 0 7.64 20.25C10.5 26.5 17 33 23.3 40.5C23.8 34 22.6 27.6 19.25 23.36A8.5 8.5 0 0 0 15 7.5Z"/>
+  <path class="r" d="M33 7.5A8.5 8.5 0 0 1 40.36 20.25C37.5 26.5 31 33 24.7 40.5C24.2 34 25.4 27.6 28.75 23.36A8.5 8.5 0 0 1 33 7.5Z"/>
+</svg>

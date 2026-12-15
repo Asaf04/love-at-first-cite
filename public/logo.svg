@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 64" width="420" height="64" role="img" aria-labelledby="t">
+  <title id="t">Love at First Cite</title>
+  <!-- Mid-tone defaults so it stays legible on light and dark READMEs (GitHub renders README images with the OS color scheme, not the page theme, so no media query here). -->
+  <style>
+    .l{fill:#2b7a88}.r{fill:#b23a46}.w{fill:#2b6f7b}.m{fill:#8a8f94}
+    text{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif;font-size:34px}
+  </style>
+  <g transform="translate(0 0) scale(1.3333)">
+    <path class="l" d="M15 7.5A8.5 8.5 0 0 0 7.64 20.25C10.5 26.5 17 33 23.3 40.5C23.8 34 22.6 27.6 19.25 23.36A8.5 8.5 0 0 0 15 7.5Z"/>
+    <path class="r" d="M33 7.5A8.5 8.5 0 0 1 40.36 20.25C37.5 26.5 31 33 24.7 40.5C24.2 34 25.4 27.6 28.75 23.36A8.5 8.5 0 0 1 33 7.5Z"/>
+  </g>
+  <text class="w" x="76" y="43.5" font-weight="600">Love <tspan class="m" font-style="italic" font-weight="400">at</tspan> First Cite</text>
+</svg>
