@@ -640,8 +640,55 @@ a:hover { color: var(--ink-hover); text-decoration-thickness: 2px; }
   font-size: var(--fs-xs);
   color: var(--text-muted);
 }
-.footer-meta a { color: inherit; text-underline-offset: 3px; }
-.footer-meta a:hover { color: var(--ink); }
+.footer-meta__email { user-select: all; }
+
+/* Contact menu: Gmail / Outlook.com / default app / copy address */
+.contact-menu { position: relative; align-self: flex-start; margin-block-start: var(--sp-1); }
+.contact-menu .contact-card__link { margin: 0; font: inherit; font-weight: 600; background: transparent; cursor: pointer; }
+.contact-menu .contact-card__link[aria-expanded="true"] { background: var(--ink); color: var(--on-ink); }
+.contact-menu__chevron { transition: transform var(--dur) var(--ease); }
+.contact-menu__chevron.is-open { transform: rotate(180deg); }
+.contact-menu__panel {
+  position: absolute;
+  inset-block-start: calc(100% + var(--sp-2));
+  inset-inline-start: 0;
+  z-index: 20;
+  min-inline-size: 15rem;
+  display: flex;
+  flex-direction: column;
+  padding: var(--sp-1);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  box-shadow: var(--shadow-pop);
+  animation: contact-menu-in var(--dur) var(--ease);
+}
+.contact-menu__panel[hidden] { display: none; }
+@keyframes contact-menu-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.contact-menu__item {
+  display: grid;
+  grid-template-columns: 1.25rem 1fr;
+  align-items: center;
+  column-gap: var(--sp-3);
+  padding: var(--sp-2) var(--sp-3);
+  border: 0;
+  border-radius: var(--r-sm);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+.contact-menu__item .icon { inline-size: 1.25rem; block-size: 1.25rem; color: var(--text-muted); }
+.contact-menu__item:hover, .contact-menu__item:focus-visible { background: var(--ink-soft); outline: none; }
+.contact-menu__item:focus-visible { box-shadow: inset 0 0 0 2px var(--focus); }
+.contact-menu__item .contact-menu__ok { color: var(--ink); }
+.contact-menu__addr { grid-column: 2; justify-self: start; font-size: var(--fs-xs); color: var(--text-muted); unicode-bidi: isolate; }
+@media (prefers-reduced-motion: reduce) {
+  .contact-menu__panel { animation: none; }
+  .contact-menu__chevron { transition: none; }
+}
 @media (max-width: 800px) {
   .contact-grid { grid-template-columns: minmax(0, 1fr); }
   .contact-card { padding: var(--sp-4); }
